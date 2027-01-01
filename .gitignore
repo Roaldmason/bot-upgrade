@@ -1,0 +1,6 @@
+.env
+.venv/
+.arbitrage_state.json
+__pycache__/
+.pytest_cache/
+*.pyc
